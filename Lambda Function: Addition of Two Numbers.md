@@ -20,3 +20,4 @@ print(f(a, b))
 ## Output
 <img width="1187" height="267" alt="image" src="https://github.com/user-attachments/assets/b891b0fa-46af-4b7a-991e-b343985c2a99" />
 ## Result
+Illustrative IDLE output using sample inputs 10 and 2
