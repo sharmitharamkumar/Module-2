@@ -24,3 +24,4 @@ result(a, b)
 ## Output
 <img width="1312" height="232" alt="image" src="https://github.com/user-attachments/assets/37d2cd76-083e-4d25-b82c-a7aa2108ae97" />
 ## Result
+Thus, the Python program to calculate the modulo of two numbers using a user-defined function and the % operator was successfully implemented.
